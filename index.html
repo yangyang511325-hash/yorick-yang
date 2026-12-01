@@ -13,13 +13,45 @@
     .hero{padding:55px 0 46px;border-bottom:1px solid var(--line)}.eyebrow,.date{font:13px/1.6 ui-monospace,monospace;color:var(--muted);letter-spacing:.08em}h1{font:600 clamp(44px,7vw,78px)/1.15 "Songti SC",SimSun,serif;margin:16px 0}h2{font:600 30px "Songti SC",SimSun,serif}.hero p{max-width:600px;color:var(--muted)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:28px 0 16px}.filters{display:flex;gap:12px;flex-wrap:wrap}.filters button{border:0;background:none;padding:7px 4px}.primary{border:0;border-radius:5px;padding:9px 16px;background:var(--btn);color:#fff}.secondary{border:1px solid var(--line);border-radius:5px;padding:8px 14px;background:transparent}.archive{display:grid;grid-template-columns:190px minmax(0,1fr);gap:32px;border-top:1px solid var(--line);padding-top:20px}.subnav h3{font-size:16px;font-weight:600;margin:0 0 12px}.subnav button{display:flex;justify-content:space-between;gap:12px;width:100%;border:0;border-radius:5px;background:none;text-align:left;padding:8px 10px}.subnav button.active{background:var(--card);box-shadow:none}.subnav button span:last-child{color:var(--muted)}.list{display:grid;gap:12px}.year-heading{font:600 28px "Songti SC",SimSun,serif;margin:8px 0 0}.entry{background:var(--card);border:1px solid var(--line);border-radius:7px;padding:18px}.entry summary{cursor:pointer;list-style:none}.entry summary::-webkit-details-marker{display:none}.entry h3{font:600 23px "Songti SC",SimSun,serif;margin:6px 0}.tag{color:var(--accent)}.entry-meta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.body{white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);padding-top:15px;margin-top:15px}.entry-actions{margin-top:14px}
     .subnav h4{font-size:14px;margin:18px 10px 5px;color:var(--muted)}#aboutPage{padding:20px 0 55px}.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,300px);gap:28px;align-items:start}.about-text{white-space:pre-wrap;overflow-wrap:anywhere}.about-grid img{width:100%;border-radius:7px;object-fit:cover}.hint,.status{color:var(--muted);font-size:14px}.status[role=alert]{color:var(--accent)}dialog{width:min(620px,94vw);max-height:90vh;overflow:auto;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:9px;padding:24px}dialog::backdrop{background:#17251bb0}dialog label{display:block;margin:12px 0}dialog input,dialog textarea,dialog select{display:block;width:100%;padding:9px;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:5px}textarea{min-height:150px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding:20px 0;margin-top:48px;color:var(--muted);font-size:14px}footer button{border:0;background:none;text-decoration:underline;padding:0;font-size:inherit}[hidden]{display:none!important}
     @media(prefers-color-scheme:dark){:root{--bg:#15241b;--fg:#e6ede2;--muted:#b1c1ad;--line:#536756;--card:#22372a;--accent:#e5a582;--btn:#dce9d9}.primary{color:#1b3022}}
-    @media(max-width:650px){.about-grid,.archive{grid-template-columns:1fr}header{align-items:flex-start}.hero{padding:35px 0}.subnav{display:flex;gap:6px;flex-wrap:wrap}.subnav h3{width:100%}.subnav button{width:auto}}
-  .hero{display:grid;grid-template-columns:140px 1fr;gap:36px;align-items:center}.calendar{display:flex;flex-direction:column;text-align:center;border-right:1px solid var(--line);padding-right:30px;color:var(--muted)}.calendar strong{font:64px/1.3 Georgia,serif;color:var(--fg)}.welcome{display:flex;align-items:center;gap:24px}.welcome h1{font-size:clamp(32px,5vw,60px)}#avatar{width:100px;height:100px;border-radius:50%;object-fit:cover}#avatarOpen{margin-left:16px}@media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px}.calendar{flex-direction:row;gap:12px;align-items:center;border:0;padding:0}.calendar strong{font-size:32px}.welcome{flex-wrap:wrap}} </style>
+    @media(max-width:650px){.about-grid{grid-template-columns:1fr}header{align-items:flex-start}.hero{padding:35px 0}.subnav{display:flex;gap:6px;flex-wrap:wrap}.subnav h3{width:100%}.subnav button{width:auto}}
+  .hero{display:grid;grid-template-columns:140px 1fr;gap:36px;align-items:center}.calendar{display:flex;flex-direction:column;text-align:center;border-right:1px solid var(--line);padding-right:30px;color:var(--muted)}.calendar strong{font:64px/1.3 Georgia,serif;color:var(--fg)}.welcome{display:flex;align-items:center;gap:24px}.welcome h1{font-size:clamp(32px,5vw,60px)}#avatar{width:100px;height:100px;border-radius:50%;object-fit:cover}#avatarOpen{margin-left:16px}@media(max-width:650px){.hero{grid-template-columns:1fr;gap:20px}.calendar{flex-direction:row;gap:12px;align-items:center;border:0;padding:0}.calendar strong{font-size:32px}.welcome{flex-wrap:wrap}} .archive {
+  grid-template-columns: clamp(7rem, 21%, 14rem) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(.75rem, 3vw, 2.5rem);
+  border-top: 0;
+  padding-top: 2rem;
+}
+.archive .subnav {display:block;border-right:1px solid var(--line);padding-right:clamp(.5rem, 2vw, 1.5rem)}
+.archive h2 {font-size:clamp(1.25rem, 3vw, 1.9rem);margin:0}
+.post-column .toolbar {margin:0 0 1rem}
+.archive .filters {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem;margin:1rem 0}
+.archive .filters button {justify-content:center}
+.archive .subnav button {width:100%;overflow-wrap:anywhere}
+.post-column {min-width:0;overflow-wrap:anywhere}
+@media(max-width:650px){
+  .archive {grid-template-columns:clamp(5.4rem,27%,8rem) minmax(0,1fr)}
+  .archive .subnav button {gap:.22rem;padding:.4rem .15rem;font-size:.875rem}
+  .archive .entry {padding:.65rem}
+  .archive .entry h3 {font-size:1.15rem}
+}
+</style>
 </head>
 <body>
   <header><a class="brand" href="#首页">yorick-yang<em>.</em></a><nav aria-label="主导航"><a href="#首页" id="homeNav">首页</a><a href="#资料" data-nav="资料">资料</a><a href="#博客" data-nav="博客">博客</a><a href="#杂感" data-nav="杂感">杂感</a><a href="#关于我" id="aboutNav">关于我</a></nav></header>
   <main>
-    <div id="homePage"><section class="hero"><div class="calendar" aria-label="今天的日期"><span id="todayMonth"></span><strong id="todayDay"></strong><span id="todayWeek"></span></div><div class="welcome"><img id="avatar" alt="Yorick 的头像" hidden><div><div class="eyebrow">YORICK YANG</div><h1>Yorick的个人空间</h1><p id="greeting">欢迎来到我的个人空间。</p><a href="#关于我">关于我</a><button class="secondary" id="avatarOpen" hidden>设置头像</button></div></div></section><section><div class="toolbar"><h2 id="listHeading">文章与笔记</h2><div class="filters" aria-label="大类筛选"><button data-filter="全部">全部</button><button data-filter="资料">资料</button><button data-filter="博客">博客</button><button data-filter="杂感">杂感</button></div><button class="primary" id="newArticle" hidden>写新内容</button></div><div class="archive"><aside class="subnav" aria-label="小分类筛选"><h3>小分类</h3><div id="subcategories"></div></aside><div><div class="list" id="list"></div><p class="hint" id="empty" hidden>这个分类还没有内容。</p></div></div></section></div>
+    <div id="homePage"><section class="hero"><div class="calendar" aria-label="今天的日期"><span id="todayMonth"></span><strong id="todayDay"></strong><span id="todayWeek"></span></div><div class="welcome"><img id="avatar" alt="Yorick 的头像" hidden><div><div class="eyebrow">YORICK YANG</div><h1>Yorick的个人空间</h1><p id="greeting">欢迎来到我的个人空间。</p><a href="#关于我">关于我</a><button class="secondary" id="avatarOpen" hidden>设置头像</button></div></div></section><section class="archive" aria-label="文章目录">
+  <aside class="subnav" aria-label="文章分类">
+    <h2>分类</h2>
+    <div class="filters" aria-label="大类筛选">
+      <button data-filter="全部">全部</button><button data-filter="资料">资料</button>
+      <button data-filter="博客">博客</button><button data-filter="杂感">杂感</button>
+    </div>
+    <h3>小分类</h3><div id="subcategories"></div>
+  </aside>
+  <div class="post-column">
+    <div class="toolbar"><h2 id="listHeading">文章与笔记</h2><button class="primary" id="newArticle" hidden>写新内容</button></div>
+    <div class="list" id="list"></div><p class="hint" id="empty" hidden>这个分类还没有内容。</p>
+  </div></section></div>
     <section id="aboutPage" hidden><div class="toolbar"><h1>关于我</h1><div class="actions"><button class="primary" id="editAbout" hidden>编辑文字与图片</button><button class="secondary" id="removeAboutImage" hidden>删除当前图片</button></div></div><div class="about-grid"><p class="about-text" id="aboutText"></p><img id="aboutImage" alt="关于我的图片" hidden></div></section>
   </main>
   <footer><span>yorick-yang · 山间手记</span><button id="loginOpen">站主登录</button><button id="logout" hidden>退出站主模式</button></footer>
